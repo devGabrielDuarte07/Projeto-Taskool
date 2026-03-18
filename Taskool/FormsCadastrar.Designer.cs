@@ -43,6 +43,8 @@
             this.btnFoto = new System.Windows.Forms.Button();
             this.btnGerarAleatorio = new System.Windows.Forms.Button();
             this.btnSalvar = new System.Windows.Forms.Button();
+            this.dataNasc = new System.Windows.Forms.DateTimePicker();
+            this.label6 = new System.Windows.Forms.Label();
             ((System.ComponentModel.ISupportInitialize)(this.ftCredencial)).BeginInit();
             this.SuspendLayout();
             // 
@@ -179,11 +181,33 @@
             this.btnSalvar.UseVisualStyleBackColor = true;
             this.btnSalvar.Click += new System.EventHandler(this.btnSalvar_Click);
             // 
+            // dataNasc
+            // 
+            this.dataNasc.Format = System.Windows.Forms.DateTimePickerFormat.Short;
+            this.dataNasc.Location = new System.Drawing.Point(194, 264);
+            this.dataNasc.Name = "dataNasc";
+            this.dataNasc.Size = new System.Drawing.Size(78, 20);
+            this.dataNasc.TabIndex = 8;
+            this.dataNasc.Value = new System.DateTime(2026, 3, 18, 15, 2, 36, 0);
+            this.dataNasc.ValueChanged += new System.EventHandler(this.dataNasc_ValueChanged);
+            // 
+            // label6
+            // 
+            this.label6.AutoSize = true;
+            this.label6.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label6.Location = new System.Drawing.Point(66, 264);
+            this.label6.Name = "label6";
+            this.label6.Size = new System.Drawing.Size(108, 20);
+            this.label6.TabIndex = 9;
+            this.label6.Text = "Data de nasc.";
+            // 
             // FormsCadastrar
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(631, 522);
+            this.Controls.Add(this.label6);
+            this.Controls.Add(this.dataNasc);
             this.Controls.Add(this.btnSalvar);
             this.Controls.Add(this.btnGerarAleatorio);
             this.Controls.Add(this.btnFoto);
@@ -200,6 +224,7 @@
             this.Controls.Add(this.label1);
             this.Name = "FormsCadastrar";
             this.Text = "FormsCadastrar";
+            this.Load += new System.EventHandler(this.FormsCadastrar_Load);
             ((System.ComponentModel.ISupportInitialize)(this.ftCredencial)).EndInit();
             this.ResumeLayout(false);
             this.PerformLayout();
@@ -222,5 +247,7 @@
         private System.Windows.Forms.Button btnFoto;
         private System.Windows.Forms.Button btnGerarAleatorio;
         private System.Windows.Forms.Button btnSalvar;
+        private System.Windows.Forms.DateTimePicker dataNasc;
+        private System.Windows.Forms.Label label6;
     }
 }

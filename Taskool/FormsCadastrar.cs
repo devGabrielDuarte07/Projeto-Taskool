@@ -31,7 +31,7 @@ namespace Taskool
 
             return Regex.IsMatch(email, padrao);
         }
-
+        bool dataSelecionada = false;
         private void btnSalvar_Click(object sender, EventArgs e)
         {
 
@@ -88,18 +88,38 @@ namespace Taskool
         private void btnGerarAleatorio_Click(object sender, EventArgs e)
         {
             string dados = TxtNome.Text;
+            DateTime? dataNasci = null;
+
+            if (dataNasc.CustomFormat != " ")
+            {
+                dataNasci = dataNasc.Value;
+            }
             string[] partes = dados.Split(' ');
-            if (partes.Length >= 2)
+            if (partes.Length >= 2 && dataSelecionada) 
             {
                 string primeiroNome = partes[0];
                 string ultimoSobrenome = partes[partes.Length - 1];
-                TxtUsuario.Text = $"{primeiroNome}.{ultimoSobrenome}.";
+                string ano2Digitos = dataNasci.Value.ToString("yy");
+                TxtUsuario.Text = $"{primeiroNome}.{ultimoSobrenome}{ano2Digitos}.";
             }
             else
             {
-                MessageBox.Show("Digite nome completo");
+                MessageBox.Show("Digite nome completo e coloque a data de nascimento");
                 TxtNome.Focus();
             }
+        }
+
+        private void FormsCadastrar_Load(object sender, EventArgs e)
+        {
+            dataNasc.Format = DateTimePickerFormat.Custom;
+            dataNasc.CustomFormat = "  /  /";
+            dataSelecionada = false;
+        }
+
+        private void dataNasc_ValueChanged(object sender, EventArgs e)
+        {
+            dataNasc.CustomFormat = "dd/MM/yyyy";
+            dataSelecionada = true;
         }
     }
 }

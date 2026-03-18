@@ -31,6 +31,7 @@ namespace Taskool
         private void linkTeclado_LinkClicked(object sender, LinkLabelLinkClickedEventArgs e)
         {
             Process.Start(@"C:\Program Files\Common Files\microsoft shared\ink\TabTip.exe");
+            txtBoxUsuario.Focus();
         }
 
         private void linkLabel2_LinkClicked(object sender, LinkLabelLinkClickedEventArgs e)
@@ -40,15 +41,15 @@ namespace Taskool
 
         private void btnEntrar_Click(object sender, EventArgs e)
         {
-            var usuarioBuscado = ctx.Usuario.FirstOrDefault(x => x.Usuario1 == txtBoxUsuario.Text);
+            var usuarioBuscado = ctx.Usuario.FirstOrDefault(x => x.Usuario1 == txtBoxUsuario.Text || x.Email == txtBoxUsuario.Text);
             
             if (usuarioBuscado == null) {
                 MessageBox.Show("Dados invalidos");
                 return;
             }
 
-            
-            new FormsTelaPrincipal().Show();
+            FormsTelaPrincipal form = new FormsTelaPrincipal(usuarioBuscado);
+            form.Show();
             this.Hide();
         }
 
@@ -56,12 +57,34 @@ namespace Taskool
         {
             var usuarioBuscado = ctx.Usuario.FirstOrDefault(x => x.Usuario1 == txtBoxUsuario.Text);
 
+            if(usuarioBuscado == null)
+            {
+                return;
+            }
             if (usuarioBuscado.Foto != null)
             {
                 using (MemoryStream ms = new MemoryStream(usuarioBuscado.Foto))
                 {
                     ftUsuario.Image = Image.FromStream(ms);
                 }
+            }
+        }
+
+        private void txtBoxUsuario_KeyUp(object sender, KeyEventArgs e)
+        {
+            lblCapsLock.Visible = Control.IsKeyLocked(Keys.CapsLock);
+        }
+
+        private void Form1_Load(object sender, EventArgs e)
+        {
+            lblCapsLock.Visible= false;
+        }
+
+        private void txtBoxUsuario_KeyDown(object sender, KeyEventArgs e)
+        {
+            if (e.Control && (e.KeyCode == Keys.C || e.KeyCode == Keys.V || e.KeyCode == Keys.X))
+            {
+                e.SuppressKeyPress = true; // bloqueia a ação
             }
         }
     }

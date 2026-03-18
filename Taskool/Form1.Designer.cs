@@ -37,6 +37,7 @@
             this.ftUsuario = new System.Windows.Forms.PictureBox();
             this.btnEntrar = new System.Windows.Forms.Button();
             this.linkLabel2 = new System.Windows.Forms.LinkLabel();
+            this.lblCapsLock = new System.Windows.Forms.Label();
             ((System.ComponentModel.ISupportInitialize)(this.ftUsuario)).BeginInit();
             this.SuspendLayout();
             // 
@@ -67,6 +68,8 @@
             this.txtBoxUsuario.Name = "txtBoxUsuario";
             this.txtBoxUsuario.Size = new System.Drawing.Size(171, 32);
             this.txtBoxUsuario.TabIndex = 0;
+            this.txtBoxUsuario.KeyDown += new System.Windows.Forms.KeyEventHandler(this.txtBoxUsuario_KeyDown);
+            this.txtBoxUsuario.KeyUp += new System.Windows.Forms.KeyEventHandler(this.txtBoxUsuario_KeyUp);
             // 
             // linkTeclado
             // 
@@ -74,7 +77,7 @@
             this.linkTeclado.Location = new System.Drawing.Point(402, 189);
             this.linkTeclado.Name = "linkTeclado";
             this.linkTeclado.Size = new System.Drawing.Size(78, 13);
-            this.linkTeclado.TabIndex = 1;
+            this.linkTeclado.TabIndex = 3;
             this.linkTeclado.TabStop = true;
             this.linkTeclado.Text = "Teclado Virtual";
             this.linkTeclado.LinkClicked += new System.Windows.Forms.LinkLabelLinkClickedEventHandler(this.linkTeclado_LinkClicked);
@@ -104,7 +107,7 @@
             this.btnEntrar.Location = new System.Drawing.Point(237, 409);
             this.btnEntrar.Name = "btnEntrar";
             this.btnEntrar.Size = new System.Drawing.Size(137, 32);
-            this.btnEntrar.TabIndex = 2;
+            this.btnEntrar.TabIndex = 1;
             this.btnEntrar.Text = "Entrar";
             this.btnEntrar.UseVisualStyleBackColor = true;
             this.btnEntrar.Click += new System.EventHandler(this.btnEntrar_Click);
@@ -116,16 +119,27 @@
             this.linkLabel2.Location = new System.Drawing.Point(269, 483);
             this.linkLabel2.Name = "linkLabel2";
             this.linkLabel2.Size = new System.Drawing.Size(66, 13);
-            this.linkLabel2.TabIndex = 3;
+            this.linkLabel2.TabIndex = 4;
             this.linkLabel2.TabStop = true;
             this.linkLabel2.Text = "Cadastrar-se";
             this.linkLabel2.LinkClicked += new System.Windows.Forms.LinkLabelLinkClickedEventHandler(this.linkLabel2_LinkClicked);
+            // 
+            // lblCapsLock
+            // 
+            this.lblCapsLock.AutoSize = true;
+            this.lblCapsLock.ForeColor = System.Drawing.Color.Red;
+            this.lblCapsLock.Location = new System.Drawing.Point(210, 212);
+            this.lblCapsLock.Name = "lblCapsLock";
+            this.lblCapsLock.Size = new System.Drawing.Size(116, 13);
+            this.lblCapsLock.TabIndex = 7;
+            this.lblCapsLock.Text = "CAPS LOCK ATIVADO";
             // 
             // Form1
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(601, 524);
+            this.Controls.Add(this.lblCapsLock);
             this.Controls.Add(this.linkLabel2);
             this.Controls.Add(this.btnEntrar);
             this.Controls.Add(this.ftUsuario);
@@ -136,6 +150,7 @@
             this.Controls.Add(this.label1);
             this.Name = "Form1";
             this.Text = "Form1";
+            this.Load += new System.EventHandler(this.Form1_Load);
             ((System.ComponentModel.ISupportInitialize)(this.ftUsuario)).EndInit();
             this.ResumeLayout(false);
             this.PerformLayout();
@@ -152,6 +167,7 @@
         private System.Windows.Forms.PictureBox ftUsuario;
         private System.Windows.Forms.Button btnEntrar;
         private System.Windows.Forms.LinkLabel linkLabel2;
+        private System.Windows.Forms.Label lblCapsLock;
     }
 }
 
