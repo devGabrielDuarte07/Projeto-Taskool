@@ -1,0 +1,107 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<asmv1:assembly xsi:schemaLocation="urn:schemas-microsoft-com:asm.v1 assembly.adaptive.xsd" manifestVersion="1.0" xmlns:asmv1="urn:schemas-microsoft-com:asm.v1" xmlns="urn:schemas-microsoft-com:asm.v2" xmlns:asmv2="urn:schemas-microsoft-com:asm.v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:co.v1="urn:schemas-microsoft-com:clickonce.v1" xmlns:asmv3="urn:schemas-microsoft-com:asm.v3" xmlns:dsig="http://www.w3.org/2000/09/xmldsig#" xmlns:co.v2="urn:schemas-microsoft-com:clickonce.v2">
+  <asmv1:assemblyIdentity name="Taskool.exe" version="1.0.0.0" publicKeyToken="a18969bc624a5c00" language="neutral" processorArchitecture="msil" type="win32" />
+  <application />
+  <entryPoint>
+    <assemblyIdentity name="Taskool" version="1.0.0.0" language="neutral" processorArchitecture="msil" />
+    <commandLine file="Taskool.exe" parameters="" />
+  </entryPoint>
+  <trustInfo>
+    <security>
+      <applicationRequestMinimum>
+        <PermissionSet Unrestricted="true" ID="Custom" SameSite="site" />
+        <defaultAssemblyRequest permissionSetReference="Custom" />
+      </applicationRequestMinimum>
+      <requestedPrivileges xmlns="urn:schemas-microsoft-com:asm.v3">
+        <!--
+          UAC Manifest Options
+          If you want to change the Windows User Account Control level replace the
+          requestedExecutionLevel node with one of the following.
+
+        <requestedExecutionLevel  level="asInvoker" uiAccess="false" />
+        <requestedExecutionLevel  level="requireAdministrator" uiAccess="false" />
+        <requestedExecutionLevel  level="highestAvailable" uiAccess="false" />
+
+         If you want to utilize File and Registry Virtualization for backward
+         compatibility then delete the requestedExecutionLevel node.
+    -->
+        <requestedExecutionLevel level="asInvoker" uiAccess="false" />
+      </requestedPrivileges>
+    </security>
+  </trustInfo>
+  <dependency>
+    <dependentOS>
+      <osVersionInfo>
+        <os majorVersion="5" minorVersion="1" buildNumber="2600" servicePackMajor="0" />
+      </osVersionInfo>
+    </dependentOS>
+  </dependency>
+  <dependency>
+    <dependentAssembly dependencyType="preRequisite" allowDelayedBinding="true">
+      <assemblyIdentity name="Microsoft.Windows.CommonLanguageRuntime" version="4.0.30319.0" />
+    </dependentAssembly>
+  </dependency>
+  <dependency>
+    <dependentAssembly dependencyType="install" allowDelayedBinding="true" codebase="EntityFramework.dll" size="4994080">
+      <assemblyIdentity name="EntityFramework" version="6.0.0.0" publicKeyToken="B77A5C561934E089" language="neutral" processorArchitecture="msil" />
+      <hash>
+        <dsig:Transforms>
+          <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+        </dsig:Transforms>
+        <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+        <dsig:DigestValue>ziVXinScF6VZgyNAAErBryvzWUt5eVrlP4yrCZmej/Y=</dsig:DigestValue>
+      </hash>
+    </dependentAssembly>
+  </dependency>
+  <dependency>
+    <dependentAssembly dependencyType="install" allowDelayedBinding="true" codebase="EntityFramework.SqlServer.dll" size="592416">
+      <assemblyIdentity name="EntityFramework.SqlServer" version="6.0.0.0" publicKeyToken="B77A5C561934E089" language="neutral" processorArchitecture="msil" />
+      <hash>
+        <dsig:Transforms>
+          <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+        </dsig:Transforms>
+        <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+        <dsig:DigestValue>oNz5dcfjoUltjljMlyIQtM+RGT5HTSyGighpx2Q63lo=</dsig:DigestValue>
+      </hash>
+    </dependentAssembly>
+  </dependency>
+  <dependency>
+    <dependentAssembly dependencyType="install" allowDelayedBinding="true" codebase="Taskool.exe" size="44512">
+      <assemblyIdentity name="Taskool" version="1.0.0.0" language="neutral" processorArchitecture="msil" />
+      <hash>
+        <dsig:Transforms>
+          <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+        </dsig:Transforms>
+        <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+        <dsig:DigestValue>ZZn0uVL7MzvlRgSK2zwwFpkKqrocwqsbR5IS7h3cFO4=</dsig:DigestValue>
+      </hash>
+    </dependentAssembly>
+  </dependency>
+  <file name="Model\Model1.Context.tt" size="22930">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>iH6jRm/ArXOO/wVogKb8ZOaRJ6DvCC6vOswudwQkDnQ=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Model\Model1.tt" size="25275">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>CabSpKm6yYNT6twBZzKHKM3v3aBYMgNzK0uSDYpHoWw=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Taskool.exe.config" size="1234">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>C0okSYn+u8G1n0QjFxN4LiYQDtZ86UCsZjmj/SDF0TY=</dsig:DigestValue>
+    </hash>
+  </file>
+<publisherIdentity name="CN=DSN1191348102\Gabriel" issuerKeyHash="4f398599b152586b02a49bb0f2f1c216739b606e" /><Signature Id="StrongNameSignature" xmlns="http://www.w3.org/2000/09/xmldsig#"><SignedInfo><CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" /><SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha256" /><Reference URI=""><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature" /><Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" /></Transforms><DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" /><DigestValue>9KXxOLjEawd6db+CeAmFHm9yOgrkejPqonyK+BxDt4Y=</DigestValue></Reference></SignedInfo><SignatureValue>Cc0L4Yhh0yCsoZSY1jomFG7GBQ/9BuxhW8hlXoblw+JiWWJT9otfDxBMnPV/p13uSUYr3rb8wdk1PnIbqjXDKe+nIX7gYEcIGa/RpTTYtn+8Qa2b9sbTwkP0lsjeaUh4uxO0In+n0KcYrtZoqXi0Tv0QnLqCaUVp/E/MjGa7s30=</SignatureValue><KeyInfo Id="StrongNameKeyInfo"><KeyValue><RSAKeyValue><Modulus>tDhq5kR8hyloPuk9Wc5RxMurreM0vf0sQ6cf20k1dbVBM2tttUFrnQf6PZ8p6jgryYC6kVUjSAePDs4kfHXbhibfzvkUj+ZSqAwrQuhYnqMFLZPtvHmpMd2FpW5aAZU4j/A2zlGhdRN7tZuLRzTl3yBVOIA5gMtz4wOrLS51oTk=</Modulus><Exponent>AQAB</Exponent></RSAKeyValue></KeyValue><msrel:RelData xmlns:msrel="http://schemas.microsoft.com/windows/rel/2005/reldata"><r:license xmlns:r="urn:mpeg:mpeg21:2003:01-REL-R-NS" xmlns:as="http://schemas.microsoft.com/windows/pki/2005/Authenticode"><r:grant><as:ManifestInformation Hash="86b7431cf88a7ca2ea337ae40a3a726f1e85097882bf757a076bc4b838f1a5f4" Description="" Url=""><as:assemblyIdentity name="Taskool.exe" version="1.0.0.0" publicKeyToken="a18969bc624a5c00" language="neutral" processorArchitecture="msil" type="win32" /></as:ManifestInformation><as:SignedBy /><as:AuthenticodePublisher><as:X509SubjectName>CN=DSN1191348102\Gabriel</as:X509SubjectName></as:AuthenticodePublisher></r:grant><r:issuer><Signature Id="AuthenticodeSignature" xmlns="http://www.w3.org/2000/09/xmldsig#"><SignedInfo><CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" /><SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha256" /><Reference URI=""><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature" /><Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" /></Transforms><DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" /><DigestValue>hrfBR8xvAgcC7ip5ZZyw/CuQZUNr3zSAwTa1dr5rIiY=</DigestValue></Reference></SignedInfo><SignatureValue>RQvkwYT12M9mTJbuaP6CiA7WEZq1XHty2HzGjLU3t+TGO5KCQ1OUKMCMafRnX31I9jMw9zICFCspwpVssF+ShVyJi2gW28pkF5cRReHjftd4BNACaiJcn6X9cfqi8myf2EqQzMAPQLPOpl797F2c0qI2EqdXNOpxQq29k2HLYko=</SignatureValue><KeyInfo><KeyValue><RSAKeyValue><Modulus>tDhq5kR8hyloPuk9Wc5RxMurreM0vf0sQ6cf20k1dbVBM2tttUFrnQf6PZ8p6jgryYC6kVUjSAePDs4kfHXbhibfzvkUj+ZSqAwrQuhYnqMFLZPtvHmpMd2FpW5aAZU4j/A2zlGhdRN7tZuLRzTl3yBVOIA5gMtz4wOrLS51oTk=</Modulus><Exponent>AQAB</Exponent></RSAKeyValue></KeyValue><X509Data><X509Certificate>MIIB7TCCAVagAwIBAgIQLf/6Qu8sXLpGuLPsWZPcwTANBgkqhkiG9w0BAQsFADA1MTMwMQYDVQQDHioARABTAE4AMQAxADkAMQAzADQAOAAxADAAMgBcAEcAYQBiAHIAaQBlAGwwHhcNMjYwMzE4MTg0MDUxWhcNMjcwMzE5MDA0MDUxWjA1MTMwMQYDVQQDHioARABTAE4AMQAxADkAMQAzADQAOAAxADAAMgBcAEcAYQBiAHIAaQBlAGwwgZ8wDQYJKoZIhvcNAQEBBQADgY0AMIGJAoGBALQ4auZEfIcpaD7pPVnOUcTLq63jNL39LEOnH9tJNXW1QTNrbbVBa50H+j2fKeo4K8mAupFVI0gHjw7OJHx124Ym3875FI/mUqgMK0LoWJ6jBS2T7bx5qTHdhaVuWgGVOI/wNs5RoXUTe7Wbi0c05d8gVTiAOYDLc+MDqy0udaE5AgMBAAEwDQYJKoZIhvcNAQELBQADgYEAK/kfrUlCIZd2svPSI6AnB+gjyAdOHDKAQ+otJrHj79CpwQuGAiMvOBAHMc+g4tdg6oSop36N6JbaMwTbPGTHEB6i29nNZriPi8k4aTu+4/CStp4S0Om9Fm7aD1j5heCi7IcRGc+8rKG2GB1I1tAig3AsST8on4bswKreQ8zExrQ=</X509Certificate></X509Data></KeyInfo></Signature></r:issuer></r:license></msrel:RelData></KeyInfo></Signature></asmv1:assembly>
